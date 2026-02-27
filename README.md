@@ -11,4 +11,4 @@ Weather Forecast: Hourly and Weather Forecasts
 
 Feel free to reach out—we’ll get back to you as soon as possible!
 
-You can contact us by email: fishixapp@gmail.com.
+You can contact us by email: fishtrackerapp2026@gmail.com
